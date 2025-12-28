@@ -220,34 +220,11 @@
                             </RadioGroup>
 
                             <androidx.constraintlayout.widget.Guideline
-                                android:id="@+id/memberCountLeft"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:orientation="vertical"
-                                app:layout_constraintGuide_percent=".235" />
-
-                            <TextView
-                                android:id="@+id/memberCountByMembershipType_TextView"
-                                android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:gravity="center_vertical"
-                                android:text="Member Count: 0"
-                                android:textAlignment="center"
-                                android:textColor="@color/black"
-                                android:textSize="@dimen/_7ssp"
-                                android:textStyle="bold"
-                                app:layout_constraintBottom_toTopOf="@+id/radioGroupBottom"
-                                app:layout_constraintEnd_toStartOf="@+id/filterLeft"
-                                app:layout_constraintStart_toStartOf="@+id/memberCountLeft"
-                                app:layout_constraintTop_toTopOf="@+id/radioGroupTop"
-                                tools:ignore="RtlCompat" />
-
-                            <androidx.constraintlayout.widget.Guideline
                                 android:id="@+id/filterLeft"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:orientation="vertical"
-                                app:layout_constraintGuide_percent=".4" />
+                                app:layout_constraintGuide_percent=".24" />
 
                             <androidx.constraintlayout.widget.Guideline
                                 android:id="@+id/filterTitleRight"
@@ -352,11 +329,47 @@
                                 app:layout_constraintTop_toTopOf="@+id/radioGroupTop" />
 
                             <androidx.constraintlayout.widget.Guideline
+                                android:id="@+id/memberCountTop"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                app:layout_constraintGuide_percent=".315" />
+
+                            <androidx.constraintlayout.widget.Guideline
+                                android:id="@+id/memberCountBottom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                app:layout_constraintGuide_percent=".357" />
+
+                            <androidx.constraintlayout.widget.Guideline
+                                android:id="@+id/memberCountRight"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                app:layout_constraintGuide_percent=".142" />
+
+                            <TextView
+                                android:id="@+id/memberCountByMembershipType_TextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Member Count: 0"
+                                android:textColor="@color/black"
+                                android:textSize="@dimen/_7ssp"
+                                android:textStyle="bold"
+                                app:layout_constraintBottom_toTopOf="@+id/memberCountBottom"
+                                app:layout_constraintEnd_toStartOf="@+id/memberCountRight"
+                                app:layout_constraintHorizontal_bias="0.0"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="@+id/memberCountTop"
+                                app:layout_constraintVertical_bias="0.5" />
+
+                            <androidx.constraintlayout.widget.Guideline
                                 android:id="@+id/recyclerViewTop"
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:orientation="horizontal"
-                                app:layout_constraintGuide_percent=".305" />
+                                app:layout_constraintGuide_percent=".37" />
 
                             <androidx.recyclerview.widget.RecyclerView
                                 android:id="@+id/membersRecyclerView"
